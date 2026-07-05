@@ -1,0 +1,1 @@
+[test](https://github.com/Arnethegreat/Random-Yoshi-Stuff/blob/473e50847fcb280ba9d6f67ed68fc40a0a513ef6/Level%20and%20Midway%20Entrances/E10-midway.md)
