@@ -42,7 +42,7 @@ It does not like interactions with a certain thing in 3-7 Area 2
 </details>
 <img width="254" height="204" alt="glitchoutacrab" src="https://github.com/user-attachments/assets/da4789d0-c408-4655-be1f-ad75fe243db2" />
 
-### Kill all beginning Blow Hards in 2-2 **without** using pause items
+### Kill all beginning Blow Hards in 2-2 **without** using pause items / eggs from other stages
 <details>
 <summary><b>Hint</b></summary>
 
