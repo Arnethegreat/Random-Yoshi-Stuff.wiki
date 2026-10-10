@@ -3,6 +3,9 @@ Here's some silly challenges for ya'll. Some ez, some a bit more obscure - no Nu
 
 ***
 
+### Softlock Yourself in 5-3
+<img width="508" height="422" alt="5-3-hellooo" src="https://github.com/user-attachments/assets/f7f0c88e-d413-45ad-8cd8-6ea663d9251e" />
+
 ### Eat A Piranha (yes it is possible :))
 <img width="213" height="152" alt="EATapiranha" src="https://github.com/user-attachments/assets/c0228569-67bf-4831-9d34-545055d5bddf" />
 
