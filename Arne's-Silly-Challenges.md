@@ -15,7 +15,7 @@ Here's some silly challenges for ya'll. Some ez, some a bit more obscure - no Nu
 ### Glitch out a Crab
 <img width="254" height="204" alt="glitchoutacrab" src="https://github.com/user-attachments/assets/da4789d0-c408-4655-be1f-ad75fe243db2" />
 
-### Kill all beginning Pete Ptooies in 2-2
+### Kill all beginning Blow Hards in 2-2 **without** using pause items
 <img width="511" height="424" alt="killpeteptooie" src="https://github.com/user-attachments/assets/134ebbb3-6eab-4644-806d-40d5a4061efe" />
 
 ### How'd Pot Get Here?
