@@ -59,7 +59,7 @@ There are features/things in this game speedrunners basically never use
 <details>
 <summary><b>Hint 2</b></summary>
 
-Pause Screen has answer - but it won't be easy regardless...
+Pause Screen has the answer (sometimes)
 </details>
 <img width="762" height="626" alt="pot" src="https://github.com/user-attachments/assets/56d28520-51bd-4172-a18a-f70b45ee4d55" />
 
